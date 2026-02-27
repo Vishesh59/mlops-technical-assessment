@@ -1,0 +1,16 @@
+2026-02-21 08:55:10 - INFO - Job started
+2026-02-21 08:55:10 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-21 08:55:10 - ERROR - Validation error or exception: Missing input file.
+2026-02-26 18:16:44 - INFO - Job started
+2026-02-26 18:16:44 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 18:16:44 - ERROR - Validation error or exception: "Missing required 'close' column in the dataset."
+2026-02-26 18:22:10 - INFO - Job started
+2026-02-26 18:22:10 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 18:22:10 - ERROR - Validation error or exception: "Missing required 'close' column in the dataset."
+2026-02-26 18:39:27 - INFO - Job started
+2026-02-26 18:39:27 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-26 18:39:27 - INFO - Data loaded: 10000 rows
+2026-02-26 18:39:27 - INFO - Rolling mean calculated with window=5
+2026-02-26 18:39:27 - INFO - Signals generated
+2026-02-26 18:39:27 - INFO - Metrics: signal_rate=0.4991 rows_processed=10000
+2026-02-26 18:39:27 - INFO - Job completed successfully in 46ms
