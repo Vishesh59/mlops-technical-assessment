@@ -1,4 +1,4 @@
-# MLOps Engineering Internship: Technical Assessment
+# MLOps Engineering Internship:
 
 ## 1. Setup Instructions
 To install the necessary dependencies, run:
